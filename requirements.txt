@@ -3,7 +3,7 @@ cmake==4.3.2
 datasets==4.8.4
 faiss-cpu==1.13.2
 langchain==1.2.15
-langchain-text-splitters==1.1.1
+langchain-text-splitters==1.1.2
 llama_cpp_python==0.3.21
 numpy==2.4.4
 ollama==0.6.1
